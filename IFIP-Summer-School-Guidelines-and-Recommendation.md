@@ -41,7 +41,8 @@
 - If we have a special theme for the summer school, some of the invited speakers should give presentations related to the special theme.
 - All invited speakers are motivated not only to fly in and out, but also stay for most of the summer school for interacting with the PhD students and for providing feedback.
 - As the budget for invited speakers is usually limited, we try to invite also speakers whose travel costs are sponsored by research projects, which can then be listed as cooperating projects at the summer school website. The registration fee for keynote speakers is usually waived.
-## Registration:
+
+# Registration:
 - A secure and privacy (GDPR) compliant registration process needs to be implemented. As sensitive data is transferred about dietary requirements, security measures such as TLS encryption should be in place and if a registrations service is used, the organiser should have a data processing agreement according to art 28 GDPR and it should be taken care that the GDPR will be followed (this also means, that Google forms should not be an option).
 - A GDPR compliant consent form should be used at registration, which covers the data handling plus policy for taking pictures/videos at the summer school.
 - An Early Bird registration rate should be provide to assure that most registrations come in a good time. Before this deadline, the accepted extended abstracts should already be announced together with the information about invited speakers that are already known.
